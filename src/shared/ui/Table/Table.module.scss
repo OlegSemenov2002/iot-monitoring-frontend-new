@@ -1,0 +1,42 @@
+
+.tableAuto {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.45);
+}
+
+.tableAuto thead tr {
+  background: var(--inverted-bg-color);
+}
+
+.tableAuto th,
+.tableAuto td {
+  padding: 10px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--card-border);
+  font-size: 14px;
+}
+
+.tableAuto th {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--inverted-primary-color);
+}
+
+
+.tableAuto tbody tr {
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.tableAuto tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.01);
+}
+
+.tableAuto tbody tr:hover {
+  background: radial-gradient(circle at left, rgba(26, 11, 46, 0.6), transparent);
+  transform: translateY(-1px);
+}

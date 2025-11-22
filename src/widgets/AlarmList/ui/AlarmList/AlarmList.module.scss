@@ -1,0 +1,165 @@
+.AlarmList {
+  width: 100%;
+  background: var(--card-bg);
+  border-radius: 0;                       /* убрали радиус */
+  border: 1px solid var(--card-border);
+  padding: 20px;
+  box-shadow: none;                       /* без тени */
+  color: var(--text-primary);
+}
+
+.skeleton{
+  margin-top: 10px;
+}
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  padding: 8px 14px;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  color: var(--text-secondary);
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.03);
+  }
+}
+
+.tabActive {
+  background: var(--accent);
+  color: var(--card-bg);
+  border-color: var(--accent);
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.alarmItem {
+  display: flex;
+  align-items: flex-start;
+  background: transparent;
+  border-radius: 0;                        /* без радиуса */
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--card-border);
+  box-shadow: none;
+  transition: background 0.2s;
+
+  &:hover {
+    background: radial-gradient(circle at left, rgba(26, 11, 46, 0.45), transparent);
+  }
+}
+
+.iconBox {
+  flex-shrink: 0;
+  color: var(--accent-color);              /* жёлтый акцент */
+  margin-right: 10px;
+  margin-top: 2px;
+}
+
+.alarmContent {
+  flex: 1;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.device {
+  color: var(--text-primary);
+}
+
+.date {
+  color: var(--text-secondary);
+}
+
+.statuses {
+  display: flex;
+  gap: 16px;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-secondary);
+  transition: color 0.2s;
+
+  svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.active {
+  color: var(--accent);                    /* активное состояние */
+}
+
+.fixed {
+  opacity: 0.85;
+  background: rgba(148, 163, 184, 0.08);
+}
+
+.dateFix {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.empty {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 20px;
+}
+
+.loader,
+.error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 20px;
+  color: var(--text-secondary);
+}
+
+.retryButton {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--primary-color);
+  color: var(--card-bg);
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+
+  &:hover {
+    background: var(--accent);
+  }
+}

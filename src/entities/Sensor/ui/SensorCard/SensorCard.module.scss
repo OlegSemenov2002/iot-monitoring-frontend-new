@@ -1,0 +1,174 @@
+.SensorCard {
+  width: 50%;
+  margin-bottom: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 0;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: var(--text-primary);
+
+  &.full {
+  }
+
+  &.compact {
+  }
+
+  &.minimal {
+    padding: 16px 24px;
+
+    .icon {
+      width: 96px;
+      height: 96px;
+    }
+  }
+}
+
+.headerRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 200px;
+}
+
+.titleLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+}
+
+.titleValue {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.headerControls {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.notifyBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.notifyLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.editBtn,
+.saveBtn {
+  white-space: nowrap;
+}
+
+.icon {
+  width: 140px;
+  height: 140px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4b2cff, #7f2cff);
+  box-shadow: 0 20px 45px rgba(76, 32, 255, 0.35);
+  flex-shrink: 0;
+}
+
+.contentRow {
+  border-top: 1px solid var(--card-border);
+  padding-top: 20px;
+  display: flex;
+}
+
+.detailsCard {
+  flex: 1;
+  max-width: 720px;
+}
+
+.detailsHeader {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  column-gap: 32px;
+  row-gap: 12px;
+  font-size: 14px;
+}
+
+.detailsLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  align-self: center;
+}
+
+.detailsValue {
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+}
+
+.staticValue {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.input {
+  width: 100%;
+}
+
+.batteryValue {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.batteryText {
+  font-weight: 500;
+}
+
+.batteryBar {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.batteryBarFill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #26c281, #f2c94c);
+}

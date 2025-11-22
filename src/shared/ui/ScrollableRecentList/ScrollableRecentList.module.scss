@@ -1,0 +1,46 @@
+.ScrollableRecentList {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  height: 300px;
+  color: var(--text-primary);
+}
+
+.Title {
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.Item {
+  padding: 8px;
+  border-bottom: 1px solid var(--card-border);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.ItemSkeleton {
+  margin-bottom: 8px;
+}
+
+.Empty {
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+/* скроллбар под палитру */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--card-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 3px;
+}
